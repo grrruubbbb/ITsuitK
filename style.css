@@ -536,3 +536,122 @@ body {
 .menu-knopka:hover {
     color: #666;
 }
+
+
+
+@media (max-width: 768px) {
+  
+    .shapka {
+        flex-wrap: wrap;
+        padding: 10px 15px;
+        gap: 10px;
+    }
+    .loga {
+        font-size: 24px;
+    }
+    .men {
+        position: static; 
+        order: 3;
+        width: 100%;
+        flex: none;
+        overflow-x: auto;
+        gap: 15px;
+        padding-bottom: 5px;
+    }
+    .menu-knopka {
+        white-space: nowrap;
+        font-size: 14px;
+    }
+    .iico {
+        flex: none;
+        gap: 10px;
+        font-size: 18px;
+    }
+
+    .sliz {
+        padding: 15px 5px;
+        gap: 5px;
+    }
+    .shmot {
+        width: 75vw;
+        gap: 15px;
+    }
+    .normald {
+        width: 130px;
+    }
+    .normald img {
+        width: 120px;
+        height: 120px;
+    }
+    .normald p {
+        font-size: 14px;
+    }
+    .strelka {
+        width: 30px;
+        height: 45px;
+        font-size: 14px;
+    }
+
+    .eshe {
+        font-size: 20px;
+        padding: 0 15px;
+        margin: 25px auto 15px auto;
+    }
+
+    .lenta {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0 15px;
+        gap: 10px;
+        margin: 20px auto;
+    }
+    .newSHMot {
+        height: 220px;
+    }
+    .newSHMot p {
+        font-size: 12px;
+        bottom: 10px;
+    }
+
+    .tov-block, .acc-block, .akc-blok {
+        padding: 0 15px;
+        margin: 30px auto;
+    }
+    .tov {
+        flex: 0 0 calc((100% - 15px) / 2); 
+    }
+    .tov-fotka {
+        height: 260px;
+    }
+    .tov-name, .tov-price {
+        font-size: 13px;
+    }
+    .strelka-tov, .strelka-acc {
+        width: 28px;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .akc-set {
+        grid-template-columns: 1fr;
+    }
+    .akca {
+        height: 220px;
+    }
+    .akca-bol {
+        font-size: 16px;
+    }
+
+    .pod {
+        padding: 30px 15px;
+        margin-top: 30px;
+    }
+    .pod-vnu {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .pod-cl, .pod-cld, .pod-col {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}

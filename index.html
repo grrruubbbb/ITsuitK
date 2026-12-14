@@ -16,7 +16,7 @@
         <div class="men">
     <div class="menu-knopka" onclick="pereyti('glavnaya')">Главная</div>
     <div class="menu-knopka" onclick="pereyti('odezhda')">Коллаборации</div>
-    <div class="menu-knopka" onclick="pereyti('aksessuary')">Вещи с Людбми</div>
+    <div class="menu-knopka" onclick="pereyti('aksessuary')">Вещи с Людьми</div>
     <div class="menu-knopka" onclick="pereyti('kollaboracii')">Акции</div>
     <div class="menu-knopka" onclick="pereyti('akcii')">Аксессуары</div>
 </div>
@@ -416,19 +416,18 @@ function pereyti(kuda) {
         window.scrollTo({ top: 0, behavior: 'smooth' });
     }
     if (kuda == 'odezhda') {
-        document.querySelector('.grid').scrollIntoView({ behavior: 'smooth' });
+        document.querySelector('.lenta').scrollIntoView({ behavior: 'smooth' });
     }
     if (kuda == 'aksessuary') {
         document.querySelector('.tov-block').scrollIntoView({ behavior: 'smooth' });
     }
     if (kuda == 'kollaboracii') {
-        document.querySelector('.acc-block').scrollIntoView({ behavior: 'smooth' });
+        document.querySelector('.akc-blok').scrollIntoView({ behavior: 'smooth' });
     }
     if (kuda == 'akcii') {
         document.querySelector('.acc-block').scrollIntoView({ behavior: 'smooth' });
     }
 }
-
 </script>
 
 
