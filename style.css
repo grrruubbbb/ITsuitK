@@ -1,16 +1,21 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@600&display=swap');
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
+    background-color: #0a0a0a;
+    background-image: radial-gradient(circle at top center, #2c2c2c 0%, #0a0a0a 55%, #000000 100%);
+    color: #ffffff;
 }
+
+
 .shapka {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 15px 40px;
-    background-color: #ffffff;
-    border-bottom: 1px solid #eee;
+    background-color: #0a0a0a;
+    border-bottom: 1px solid #2a2a2a;
 }
 
 .loga {
@@ -18,25 +23,34 @@ body {
     font-weight: bold;
     font-family: Impact, sans-serif;
     letter-spacing: 1px;
-    color: #000;
+    color: #ffffff;
 }
 
 .men {
     display: flex;
     gap: 25px;
-    flex:1;
+    flex: 1;
     position: absolute;
-    left:40%;
-
-
+    left: 40%;
+    z-index: 5;
 }
 
 .men a {
-    text-decoration: none; 
-    color: #000;           
+    text-decoration: none;
+    color: #ffffff;
     font-size: 14px;
-
 }
+
+.menu-knopka {
+    cursor: pointer;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.menu-knopka:hover {
+    color: #999999;
+}
+
 .iico {
     flex: 1;
     display: flex;
@@ -46,23 +60,73 @@ body {
 }
 
 .iico span {
-    filter:grayscale(100%) brightness(0);
+    filter: grayscale(100%) brightness(0) invert(1); 
 }
 
+/* БАННЕР ARLEKIN */
+.arlekin {
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 40px;
+    height: 300px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    border: 1px solid #333333;
+    background-color: #111111;
+    background-image:
+        repeating-linear-gradient(
+            45deg,
+            rgba(255, 255, 255, 0.04) 0px,
+            rgba(255, 255, 255, 0.04) 2px,
+            transparent 2px,
+            transparent 12px
+        ),
+        radial-gradient(circle at center, #333333 0%, #151515 55%, #000000 100%);
+}
+
+.arlekin-title {
+    font-family: 'Unbounded', Arial, sans-serif;
+    font-size: 96px;
+    font-weight: 600;
+    color: #ffffff;
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 4px 20px rgba(255, 255, 255, 0.15);
+}
+
+.arlekin-dec {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    color: #b5b5b5;
+    max-width: 600px;
+    line-height: 1.5;
+}
 
 .sliz {
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #fff(214, 214, 214);
-    padding: 30px;
-    gap: 15px;
+    background-color: #141414;
+    border: 1px solid #262626;
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    gap: 20px;
 }
 
 .shmot {
     display: flex;
     gap: 40px;
-    width: 620px;;
+    width: 800px;
     overflow: hidden;
     justify-content: flex-start;
     scroll-behavior: smooth;
@@ -71,77 +135,55 @@ body {
 
 .normald {
     text-align: center;
-    color: #000;
+    color: #ffffff;
     flex-shrink: 0;
-    width: 180px;
+    width: 240px;
+    cursor: pointer;
 }
 
 .normald img {
-    width: 160px;
-    height: 160px;
+    width: 240px;
+    height: 250px;
     object-fit: cover;
     display: block;
-    margin: 0 auto 10px;
-    border-radius: 6px;
+    margin: 0 auto 14px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+    filter: grayscale(100%); 
+}
+
+.normald:hover img {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(255, 255, 255, 0.1);
 }
 
 .normald p {
-    font-size: 18px;
-    font-family: 'Trebuchet MS', sans-serif;
-    font-weight: 600;
-    margin: 0;
-}
-
-.strelka {
-    background-color: #444;
-    color: #fff;
-    border: none;
-    width: 35px;
-    height: 50px;
-    font-size: 18px;
-    cursor: pointer;
-    flex-shrink: 0;
-}
-
-.strelka:hover {
-    background-color: #666;
-}
-
-
-.lenta {
-        display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 10px;
-    max-width: 1400px;
-    margin: 50px auto;
-    padding: 0 40px;
-    box-sizing: border-box;
-}
-.newSHMot {
-        position: relative;
-    height: 350px;
-    border-radius: 8px;
-    overflow: hidden;
-    background-color: #e0e0e0;
-}
-.newSHMot img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-.newSHMot p {
-        position: absolute;
-    bottom: 15px;
-    left: 0;
-    width: 100%;
-    text-align: center;
-    color: #000;
-    font-size: 16px;
+    font-size: 20px;
     font-family: 'Unbounded', Arial, sans-serif;
     font-weight: 600;
     margin: 0;
+    color: #ffffff;
 }
+
+.strelka {
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    width: 45px;
+    height: 65px;
+    font-size: 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.strelka:hover {
+    background-color: #cccccc;
+    transform: scale(1.05);
+}
+
 .eshe {
     max-width: 1400px;
     margin: 40px auto 20px auto;
@@ -151,13 +193,53 @@ body {
     font-family: 'Unbounded', Arial, sans-serif;
     font-size: 28px;
     font-weight: 600;
-    color: #000;
+    color: #ffffff;
 }
 
 
+.lenta {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    max-width: 1400px;
+    margin: 50px auto;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.newSHMot {
+    position: relative;
+    height: 350px;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #1a1a1a;
+    border: 1px solid #262626;
+}
+
+.newSHMot img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.newSHMot p {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+    font-size: 16px;
+    font-family: 'Unbounded', Arial, sans-serif;
+    font-weight: 600;
+    margin: 0;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+
 
 .tov-block {
-        max-width: 1400px;
+    max-width: 1400px;
     margin: 50px auto;
     padding: 0 40px;
     box-sizing: border-box;
@@ -165,22 +247,16 @@ body {
     position: relative;
 }
 
-.tov-eshe {
-    font-size: 22px;
-    font-weight: normal;
-    color: #000;
-    margin-bottom: 20px;
-}
-
 .tov-set {
-            display: flex;
+    display: flex;
     gap: 15px;
     overflow: hidden;
     scroll-behavior: smooth;
 }
 
 .tov {
-    background-color: #fff;
+    background-color: #161616;
+    border: 1px solid #262626;
     padding: 10px;
     border-radius: 6px;
     transition: all 0.2s;
@@ -190,14 +266,14 @@ body {
 }
 
 .tov:hover {
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 8px 25px rgba(255, 255, 255, 0.08);
     transform: translateY(-4px);
 }
 
 .tov-fotka {
-     position: relative;
+    position: relative;
     height: 540px;
-    background-color: #f6f6f6;
+    background-color: #222222;
     border-radius: 6px;
     overflow: hidden;
     margin-bottom: 12px;
@@ -209,7 +285,6 @@ body {
     object-fit: cover;
     display: block;
 }
-
 
 .foto2 {
     display: none;
@@ -227,12 +302,13 @@ body {
     position: absolute;
     top: 12px;
     left: 12px;
-    background-color: #fff;
-    color: #000;
+    background-color: #ffffff;
+    color: #000000;
     font-size: 10px;
     padding: 4px 8px;
     border-radius: 4px;
     z-index: 2;
+    font-weight: bold;
 }
 
 .heart {
@@ -240,7 +316,7 @@ body {
     top: 10px;
     right: 12px;
     font-size: 22px;
-    color: #888;
+    color: #ffffff;
     opacity: 0;
     transition: opacity 0.2s;
     z-index: 2;
@@ -255,31 +331,31 @@ body {
     bottom: 10px;
     right: 12px;
     font-size: 14px;
-    color: #000;
+    color: #ffffff;
     letter-spacing: 2px;
     z-index: 2;
 }
 
 .tov-name {
-    font-size: 14px;
-    color: #333;
+    font-size: 15px;
+    font-weight: bold;
+    color: #ffffff;
     margin: 0 0 6px 0;
 }
 
-.tov-name {
-    font-size: 15px;
-    font-weight: bold;
-    color: #000;
+.tov-price {
+    font-size: 14px;
+    color: #aaaaaa;
     margin: 0;
 }
 
-
-.strelka-tov {
+.strelka-tov,
+.strelka-acc {
     position: absolute;
     top: 55%;
     transform: translateY(-50%);
-    background-color: #444;
-    color: #fff;
+    background-color: #ffffff;
+    color: #000000;
     border: none;
     width: 35px;
     height: 50px;
@@ -288,42 +364,10 @@ body {
     z-index: 10;
 }
 
-.strelka-tov.left {
-    left: 0px;
-}
-
-.strelka-tov.right {
-    right: 0px;
-}
-
-.snezhinka {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    z-index: 999; 
-    overflow: hidden;
-}
-.sneg {
-    position: absolute;
-    top: -30px;
-    color: #9bc4e2;
-    animation: padat linear infinite;
-    user-select: none;
-}
-@keyframes padat {
-    0% {
-        transform: translateY(0) rotate(0deg);
-        opacity: 1;
-    }
-    100% {
-        transform: translateY(105vh) rotate(360deg);
-        opacity: 0.2;
-    }
-}
-
+.strelka-tov.left { left: 0px; }
+.strelka-tov.right { right: 0px; }
+.strelka-acc.left { left: 5px; }
+.strelka-acc.right { right: 5px; }
 
 
 .akc-blok {
@@ -334,13 +378,6 @@ body {
     font-family: Arial, sans-serif;
 }
 
-.akc-name {
-        font-size: 22px;
-    font-weight: normal;
-    color: #000;
-    margin-bottom: 20px;
-}
-
 .akc-set {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -348,13 +385,15 @@ body {
 }
 
 .akca {
-        position: relative;
+    position: relative;
     height: 380px;
     border-radius: 10px;
     overflow: hidden;
-    background-color: #ddd;
+    background-color: #222;
     cursor: pointer;
+    border: 1px solid #262626;
 }
+
 .akca img {
     width: 100%;
     height: 100%;
@@ -374,7 +413,7 @@ body {
     bottom: 0;
     width: 100%;
     height: 40%;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
     z-index: 1;
 }
 
@@ -384,17 +423,20 @@ body {
     left: 20px;
     z-index: 2;
 }
+
 .akca-mal {
     font-size: 12px;
-    color: #ddd;
+    color: #ccc;
     margin: 0 0 5px 0;
 }
+
 .akca-bol {
-        font-size: 18px;
+    font-size: 18px;
     font-weight: bold;
     color: #fff;
     margin: 0;
 }
+
 
 .acc-block {
     max-width: 1400px;
@@ -413,35 +455,11 @@ body {
     padding: 10px 0;
 }
 
-.strelka-acc {
-    position: absolute;
-    top: 55%;
-    transform: translateY(-50%);
-    background-color: #444;
-    color: #fff;
-    border: none;
-    width: 35px;
-    height: 50px;
-    font-size: 18px;
-    cursor: pointer;
-    z-index: 10;
-}
-
-.strelka-acc.left {
-    left: 5px;
-}
-
-.strelka-acc.right {
-    right: 5px;
-}
-
-
-
-
 .pod {
-    background-color: #0a0a0a;
+    background-color: #000000;
+    border-top: 1px solid #222222;
     color: #fff;
-    padding: 60px 40px;
+    padding: 60px 0; 
     margin-top: 60px;
     font-family: Arial, sans-serif;
 }
@@ -449,13 +467,19 @@ body {
 .pod-vnu {
     max-width: 1400px;
     margin: 0 auto;
+    padding: 0 40px; 
+    box-sizing: border-box;
     display: flex;
     justify-content: space-between;
+    align-items: flex-start; 
     gap: 40px;
     flex-wrap: wrap;
 }
 
-.pod-cld {
+
+.pod-cl,
+.pod-cld,
+.pod-col {
     display: flex;
     flex-direction: column;
     gap: 12px;
@@ -482,6 +506,8 @@ body {
     max-width: 260px;
     display: flex;
     flex-direction: column;
+    align-items: flex-end; 
+    text-align: right;
     gap: 15px;
 }
 
@@ -496,6 +522,7 @@ body {
 .pod-social {
     display: flex;
     gap: 12px;
+    justify-content: flex-end;
 }
 
 .podv-item {
@@ -519,139 +546,39 @@ body {
     line-height: 1.5;
 }
 
-.pod-cop {
+.pod-co {
     color: #777;
     font-size: 12px;
     margin-top: 10px;
 }
 
-
-
-.menu-knopka {
-    cursor: pointer;
-    font-size: 14px;
-    color: #000;
+.snezhinka {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 999;
+    overflow: hidden;
 }
 
-.menu-knopka:hover {
-    color: #666;
+.sneg {
+    position: absolute;
+    top: -30px;
+    color: #ffffff;
+    animation: padat linear infinite;
+    user-select: none;
+    opacity: 0.7;
 }
 
-
-
-@media (max-width: 768px) {
-  
-    .shapka {
-        flex-wrap: wrap;
-        padding: 10px 15px;
-        gap: 10px;
+@keyframes padat {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
     }
-    .loga {
-        font-size: 24px;
-    }
-    .men {
-        position: static; 
-        order: 3;
-        width: 100%;
-        flex: none;
-        overflow-x: auto;
-        gap: 15px;
-        padding-bottom: 5px;
-    }
-    .menu-knopka {
-        white-space: nowrap;
-        font-size: 14px;
-    }
-    .iico {
-        flex: none;
-        gap: 10px;
-        font-size: 18px;
-    }
-
-    .sliz {
-        padding: 15px 5px;
-        gap: 5px;
-    }
-    .shmot {
-        width: 75vw;
-        gap: 15px;
-    }
-    .normald {
-        width: 130px;
-    }
-    .normald img {
-        width: 120px;
-        height: 120px;
-    }
-    .normald p {
-        font-size: 14px;
-    }
-    .strelka {
-        width: 30px;
-        height: 45px;
-        font-size: 14px;
-    }
-
-    .eshe {
-        font-size: 20px;
-        padding: 0 15px;
-        margin: 25px auto 15px auto;
-    }
-
-    .lenta {
-        grid-template-columns: repeat(2, 1fr);
-        padding: 0 15px;
-        gap: 10px;
-        margin: 20px auto;
-    }
-    .newSHMot {
-        height: 220px;
-    }
-    .newSHMot p {
-        font-size: 12px;
-        bottom: 10px;
-    }
-
-    .tov-block, .acc-block, .akc-blok {
-        padding: 0 15px;
-        margin: 30px auto;
-    }
-    .tov {
-        flex: 0 0 calc((100% - 15px) / 2); 
-    }
-    .tov-fotka {
-        height: 260px;
-    }
-    .tov-name, .tov-price {
-        font-size: 13px;
-    }
-    .strelka-tov, .strelka-acc {
-        width: 28px;
-        height: 40px;
-        font-size: 14px;
-    }
-
-    .akc-set {
-        grid-template-columns: 1fr;
-    }
-    .akca {
-        height: 220px;
-    }
-    .akca-bol {
-        font-size: 16px;
-    }
-
-    .pod {
-        padding: 30px 15px;
-        margin-top: 30px;
-    }
-    .pod-vnu {
-        flex-direction: column;
-        gap: 25px;
-    }
-    .pod-cl, .pod-cld, .pod-col {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
+    100% {
+        transform: translateY(105vh) rotate(360deg);
+        opacity: 0.2;
     }
 }

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a4f06d2916.js" crossorigin="anonymous"></script>
 </head>
 <body>
 
@@ -22,12 +23,33 @@
 </div>
 
         <div class="iico">
-            <span>🔍</span>
-            <span>👤</span>
-            <span>🤍</span>
-            <span>🛒</span>
+            <i class="fa-regular fa-user"></i>
+            <i class="fa-regular  fa-bookmark"></i>
+            <i class="fa-regular fa-bell"></i>
+            <i class="fa-regular fa-heart"></i>
         </div>
     </div>
+
+
+    <div class="arlekin">
+    <div class="arlekin-title">arlekiN</div>
+    <div class="arlekin-dec">
+        Уличная одежда, обувь, аксессуары и коллаборации. Вещи для тех, кто не боится выделяться и выражает себя через стиль.
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -303,6 +325,92 @@ alt="Бесплатная доставка">
 </div>
 
 
+
+
+
+
+
+
+<div class="acc-block">
+    <h2 class="eshe"> Джинсы &gt;</h2>
+
+    <button class="strelka-acc left" onclick="listatAcc(-1, this)">&#10094;</button>
+<button class="strelka-acc right" onclick="listatAcc(1, this)">&#10095;</button>
+
+    <div class="acc-set">
+        <div class="tov">
+            <div class="tov-fotka">
+                <span class="pred">ПРЕДЗАКАЗ</span>
+                <span class="heart">&#9825;</span>
+                <img class="foto1" src="images/sonya_klesh.jpeg" alt="">
+                <img class="foto2" src="images/jeansLLL.jpeg" alt="">
+                <span class="tochka">...</span>
+            </div>
+            <p class="tov-name">Джины КЛЕШ LLL</p>
+            <p class="tov-price">4000 ₽</p>
+        </div>
+
+        <div class="tov">
+            <div class="tov-fotka">
+                <span class="heart">&#9825;</span>
+                <img class="foto1" src="images/jean paul_tanka.jpeg" alt="">
+                <img class="foto2" src="images/jean paul.jpeg" alt="">
+                <span class="tochka">...</span>
+            </div>
+            <p class="tov-name">Джинсы КЛЕШ Jean Paul</p>
+            <p class="tov-price">4500 ₽</p>
+        </div>
+
+        <div class="tov">
+            <div class="tov-fotka">
+                <span class="heart">&#9825;</span>
+                <img class="foto1" src="images/liza_kleshi211.jpeg" alt="">
+                <img class="foto2" src="images/kleshi1222.jpeg" alt="">
+                <span class="tochka">...</span>
+            </div>
+            <p class="tov-name">Джинсы КЛЕШ Wild</p>
+            <p class="tov-price">2999 ₽</p>
+        </div>
+
+        <div class="tov">
+            <div class="tov-fotka">
+                <span class="pred">ПРЕДЗАКАЗ</span>
+                <span class="heart">&#9825;</span>
+                <img class="foto1" src="images/sqirt_klesh22.jpeg" alt="">
+                <img class="foto2" src="images/NONONO.jpeg" alt="">
+                <span class="tochka">...</span>
+            </div>
+            <p class="tov-name">Джины КЛЕШ bootcut</p>
+            <p class="tov-price">3499 ₽</p>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <div class="pod">
     <div class="pod-vnu">
         <div class="pod-cl">
@@ -334,14 +442,14 @@ alt="Бесплатная доставка">
             <div class="pod-logo">arlekiN</div>
 
             <div class="pod-social">
-                <div class="podv-item">TG</div>
-                <div class="podv-item">VK</div>
-                <div class="podv-item">TT</div>
-                <div class="podv-item">YT</div>
+                <i class="fa-brands fa-youtube"></i></i>
+            <i class="fa-brands fa-discord"></i>
+            <i class="fa-brands fa-github"></i>
+            <i class="fa-brands fa-facebook"></i>
             </div>
 
             <div class="pod-info">
-                ИП Иванов Иван Иванович<br>
+                ИП Верити Вери Веритович<br>
                 ИНН: 67676767676767<br>
                 ОГРНИП: 67524892
             </div>
@@ -404,9 +512,16 @@ for (let i = 0; i < 24; i++) {
 
     blok.appendChild(sneg);
 }
-function listatAcc(napravlenie) {
-    const set = document.querySelector('.acc-set');
-    const tov = document.querySelector('.acc-set .tov');
+function listatAcc(napravlenie, knopka) {
+    let set;
+    if (knopka) {
+       
+        set = knopka.parentElement.querySelector('.acc-set');
+    } else {
+        
+        set = document.querySelector('.acc-set');
+    }
+    const tov = set.querySelector('.tov');
     const shag = tov.offsetWidth + 15;
     set.scrollLeft += napravlenie * shag;
 }
